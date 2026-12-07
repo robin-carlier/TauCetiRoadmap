@@ -45,6 +45,10 @@ in its own supplier contracts.
    categories with the unit axiom and their homotopy categories; model categories enriched over a monoidal
    model category; the monoid axiom and model structures on monoids, modules and commutative monoids;
    simplicial model categories and the realization of simplicial objects.
+8. [**EnrichedHomotopyTheory**](EnrichedHomotopyTheory/README.md): Dwyer–Kan equivalences of categories
+   enriched in a monoidal model category; the Dwyer–Kan model structure on small enriched categories, its
+   fibrant objects and fibrations; projective and injective model structures on enriched diagram categories
+   and their invariance.
 
 ## Scope and boundaries
 
